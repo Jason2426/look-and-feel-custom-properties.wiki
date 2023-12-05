@@ -1,4 +1,7 @@
-### Kleuren  
+## Custom properties 
+> Hieronder heb ik alvast een begin gemaakt aan de custom properties 
+
+### Kleuren 🎨 
 In de css hieronder heb ik de kleuren van de style guide toegevoegd als custom properties 
 ```css 
 
@@ -17,7 +20,7 @@ body{
 }
 
 ```
-### Fonts / Tekst 
+### Fonts / Tekst 🔠 
 In de css hieronder heb ik de fonts toegevoegd van de style guide als custom properties.
 ``` css
 /* Font */ 
@@ -30,7 +33,7 @@ In de css hieronder heb ik de fonts toegevoegd van de style guide als custom pro
 
 ```
 
-### Loading in Fonts 
+### Loading in Fonts 🔋 
 
 Naast het toevoegen van custom properties heb ik ook een speciale font ('Halton') gedownload en klaar gemaakt voor gebruik. Zie hieronder de CSS die ik heb gebruikt. 
 
